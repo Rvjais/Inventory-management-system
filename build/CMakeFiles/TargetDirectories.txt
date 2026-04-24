@@ -1,0 +1,5 @@
+/home/veer/Ranveer/inventory-system/build/CMakeFiles/app.dir
+/home/veer/Ranveer/inventory-system/build/CMakeFiles/edit_cache.dir
+/home/veer/Ranveer/inventory-system/build/CMakeFiles/rebuild_cache.dir
+/home/veer/Ranveer/inventory-system/build/CMakeFiles/app_autogen_timestamp_deps.dir
+/home/veer/Ranveer/inventory-system/build/CMakeFiles/app_autogen.dir

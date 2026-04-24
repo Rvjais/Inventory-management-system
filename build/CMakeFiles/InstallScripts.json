@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/veer/Ranveer/inventory-system/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
